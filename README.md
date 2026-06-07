@@ -1,1 +1,2 @@
 # day3-lists-tuples
+Today topics i learned LISTS and TUPLES also i practice some programs which is in LISTS the programs like Create List and Print,Add Element to List,Remove Element from List,Access Elements Using Index,Find Length of List,Sum of List Elements,Find Maximum in List,Print Even Numbers from List,Largest & Smallest Number in List,Remove Duplicates from List in TUPLE Create Tuple and Print,Access Tuple Elements.
